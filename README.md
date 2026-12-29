@@ -19,3 +19,6 @@ This package was generated but not run on a physical Android device or deployed 
 
 ## Android install fix
 This package includes 192×192 and 512×512 PNG app icons and an updated manifest/service worker. Upload the complete folder, including `icons`, to HTTPS. Then reload the site and try Install app again. If Brave still shows the old install status, clear the site's cached data and revisit the URL. Create shortcut remains a fallback but may open in the browser.
+
+
+Exercise-list fix: legacy literal `\\n` separators are converted to separate exercise names; dropdowns now use one option per exercise. Existing workout history is preserved.
