@@ -22,3 +22,6 @@ This package includes 192×192 and 512×512 PNG app icons and an updated manifes
 
 
 Exercise-list fix: legacy literal `\\n` separators are converted to separate exercise names; dropdowns now use one option per exercise. Existing workout history is preserved.
+
+
+Workout screen update: date and Workout split dropdown are together. Select Pull, Push, Legs, Rest, Pull Variation 2, or Push Variation 2 per session. Changing split asks whether to load its default exercises or keep current exercise entries. The chosen split is saved with the workout. Typography is now a clearer modern sans-serif while retaining the retro palette.
