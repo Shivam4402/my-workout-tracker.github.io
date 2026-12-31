@@ -29,3 +29,7 @@ Workout screen update: date and Workout split dropdown are together. Select Pull
 
 ## Version 5 JavaScript repair
 Fixed a stray literal newline escape that caused a JavaScript parse error and prevented the app's controls from initializing. The script passed Node.js syntax validation before packaging. Service-worker cache version was bumped to v5.
+
+
+## Split-linked exercise dropdowns (v6)
+Changing Workout split immediately replaces the exercise cards with the selected split's exercise list. Each exercise dropdown is filtered to that split's list rather than showing exercises from every workout day. Rest displays a rest-day message. The confirmation dialog has been removed to keep selection simple.
