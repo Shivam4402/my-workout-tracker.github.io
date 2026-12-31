@@ -25,3 +25,7 @@ Exercise-list fix: legacy literal `\\n` separators are converted to separate exe
 
 
 Workout screen update: date and Workout split dropdown are together. Select Pull, Push, Legs, Rest, Pull Variation 2, or Push Variation 2 per session. Changing split asks whether to load its default exercises or keep current exercise entries. The chosen split is saved with the workout. Typography is now a clearer modern sans-serif while retaining the retro palette.
+
+
+## Version 5 JavaScript repair
+Fixed a stray literal newline escape that caused a JavaScript parse error and prevented the app's controls from initializing. The script passed Node.js syntax validation before packaging. Service-worker cache version was bumped to v5.
